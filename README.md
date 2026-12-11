@@ -339,7 +339,7 @@ counters.
 per-process bytes are available on your machine:
 
 ```text
-dtop 0.1.0 - Desultory Top
+dtop 1.0.0 - Desultory Top
 python 3.15.2 on Darwin 27.2.0
 psutil 7.2.2
 collector: macos-nettop - per-process / per-flow byte counters via nettop (no root needed)

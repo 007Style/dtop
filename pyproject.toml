@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ddtop"
-version = "0.1.0"
+version = "1.0.0"
 description = "dtop (Desultory Top) - find processes with very infrequent network activity, with a self-adjusting sliding window"
 readme = "README.md"
 requires-python = ">=3.10"
